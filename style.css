@@ -1,0 +1,64 @@
+body {
+  font-family: Arial;
+  
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(to right, #1e3c72, #2a5298);
+  padding: 80px 0;
+}
+
+.profile-img {
+  width: 120px;
+  border-radius: 50%;
+}
+
+/* SECTION */
+section {
+  padding: 60px 0;
+}
+
+/* TITLE LINE */
+h2::after {
+  content: "";
+  width: 60px;
+  height: 3px;
+  background: gold;
+  display: block;
+  margin: 10px auto;
+}
+
+/* CARD */
+.card {
+  border: none;
+  min-height: 150px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.project-card {
+  border-radius: 12px;
+  transition: 0.3s;
+  min-height: 220px;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* SKILLS */
+.skill-box {
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.skill-box:hover {
+  transform: translateY(-5px);
+}
+
+footer{
+    margin-top: auto;
+}
